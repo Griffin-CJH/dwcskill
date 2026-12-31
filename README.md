@@ -6,7 +6,7 @@
 
 | Skill | 能帮你做什么 |
 |---|---|
-| [`dwc-secretary`](./skills/dwc-secretary/) 私人秘书 | 做事前先查以前怎么做的，做完存好成果，把你的每次修改写成规则，下次照着做 |
+| [`dwc-secretary`](./skills/dwc-secretary/) 私人秘书 | 你只管说话，它认出是哪件事，自己做或派帮手做，把你的每次修改变成下次照做的规则 |
 
 ## 安装
 
